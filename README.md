@@ -3,7 +3,7 @@
 ## 1 Install cli
 
 ```sh
-cargo install sails-cli@1.0.0-beta.3
+cargo install sails-cli@1.0.0-beta.2
 ```
 
 ## 2 Create the contract
